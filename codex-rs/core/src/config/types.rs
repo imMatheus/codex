@@ -686,6 +686,7 @@ pub enum MiniGameKind {
     SubwaySurfer,
     Snake,
     FlappyBird,
+    Pacman,
 }
 
 /// Collection of settings that are specific to the TUI.

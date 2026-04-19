@@ -5675,6 +5675,16 @@ impl ChatWidget {
                 ..Default::default()
             },
             SelectionItem {
+                name: "Pacman".to_string(),
+                description: Some("Munch pellets and dodge ghosts through the maze".to_string()),
+                is_current: current == MiniGameKind::Pacman,
+                actions: vec![Box::new(|tx| {
+                    tx.send(AppEvent::UpdateMiniGameKind(MiniGameKind::Pacman));
+                })],
+                dismiss_on_select: true,
+                ..Default::default()
+            },
+            SelectionItem {
                 name: "Quit Games".to_string(),
                 description: Some("Close the game and return to the input bar".to_string()),
                 is_current: false,

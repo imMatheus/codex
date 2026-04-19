@@ -3150,6 +3150,7 @@ impl App {
                     codex_core::config::types::MiniGameKind::SubwaySurfer => "subway_surfer",
                     codex_core::config::types::MiniGameKind::Snake => "snake",
                     codex_core::config::types::MiniGameKind::FlappyBird => "flappy_bird",
+                    codex_core::config::types::MiniGameKind::Pacman => "pacman",
                 };
                 let edit = ConfigEdit::SetPath {
                     segments: vec!["tui".to_string(), "mini_game".to_string()],

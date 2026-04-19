@@ -1,5 +1,6 @@
 pub(crate) mod connect4;
 pub(crate) mod flappy_bird;
+pub(crate) mod pacman;
 pub(crate) mod snake;
 pub(crate) mod subway_surfer;
 pub(crate) mod tetris;
@@ -60,6 +61,7 @@ impl GameOverlay {
             }
             MiniGameKind::Snake => Box::new(snake::SnakeGame::new(frame_requester)),
             MiniGameKind::FlappyBird => Box::new(flappy_bird::FlappyBirdGame::new(frame_requester)),
+            MiniGameKind::Pacman => Box::new(pacman::PacmanGame::new(frame_requester)),
         };
         Self {
             game,
